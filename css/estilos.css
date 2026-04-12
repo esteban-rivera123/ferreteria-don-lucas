@@ -187,21 +187,41 @@ body {
     }
 }
 
-/* ESTILOS LOGIN - SEMANA 4 */
-#seccion-login {
-    width: 400px;
-    margin: 40px auto;
-    padding: 20px;
-    border: 1px solid #333;
-    background-color: #f4f4f4;
-    text-align: center;
+
+#contenedor-login-boceto {
+    padding: 40px;
+    border: 2px solid #000;
+    margin: 20px 0;
 }
 
-.campo {
+#cuadro-formulario {
+    width: 60%;
+    margin: 0 auto;
+    border: 3px dashed #000;
+    padding: 30px;
     text-align: left;
 }
 
-.campo input {
-    width: 95%;
-    padding: 5px;
+#cuadro-formulario h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.input-boceto {
+    width: 100%;
+    border: 2px solid #000;
+    padding: 8px;
+    margin-bottom: 15px;
+}
+
+.boton-gris {
+    background-color: #cccccc;
+    color: #000;
+    border: 2px solid #000;
+    padding: 10px 40px;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    display: block;
+    margin: 0 auto;
 }
