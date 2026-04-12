@@ -1,0 +1,188 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+}
+
+#contenedor {
+    width: 960px;
+    margin: 20px auto;
+    background-color: #ffffff;
+    border: 1px solid #cccccc;
+}
+
+/* HEADER */
+#header {
+    padding: 15px 20px;
+    border-bottom: 2px solid #cccccc;
+}
+
+#header-logo {
+    float: left;
+    width: 60%;
+}
+
+#header-logo img {
+    width: 110px;
+    height: 80px;
+    border: 2px solid #333333;
+    float: left; /* Flotamos la imagen a la izquierda */
+    margin-right: 15px; /* Reemplazamos el 'gap' con un margen tradicional */
+}
+
+#header-logo span {
+    font-size: 22px;
+    font-weight: bold;
+    color: #333333;
+    line-height: 80px; /* Centrado vertical manual como en los videos antiguos */
+}
+
+#header-nav {
+    float: right;
+    padding-top: 15px;
+}
+
+#header-nav a {
+    color: #0000ff;
+    text-decoration: underline;
+    font-size: 15px;
+    margin-left: 25px;
+}
+
+#header-nav a:hover {
+    color: #cc0000;
+}
+
+/* BANNER */
+#seccion-banner {
+    border: 1px solid #cccccc;
+    margin: 15px;
+    text-align: center;
+}
+
+#seccion-banner img {
+    width: 100%;
+    display: block;
+}
+
+/* SECCIÓN INFO (gerente + datos) */
+#seccion-info {
+    border: 1px solid #cccccc;
+    margin: 15px;
+    padding: 15px;
+    overflow: hidden;
+}
+
+#imagen-gerente {
+    float: left;
+    width: 30%;
+    border: 1px solid #333333;
+    text-align: center;
+    padding: 10px;
+}
+
+#imagen-gerente img {
+    width: 100%;
+    display: block;
+}
+
+#imagen-gerente p {
+    margin-top: 8px;
+    font-size: 13px;
+    font-weight: bold;
+    text-align: center;
+    line-height: 1.6;
+}
+
+#datos-empresa {
+    float: left;
+    width: 65%;
+    margin-left: 4%;
+    border: 1px solid #333333;
+    padding: 20px;
+}
+
+#datos-empresa p {
+    font-size: 15px;
+    margin-bottom: 18px;
+    line-height: 1.5;
+}
+
+/* IMAGEN REPRESENTATIVA */
+#seccion-representativa {
+    border: 1px solid #cccccc;
+    margin: 15px;
+    padding: 15px;
+    text-align: center;
+}
+
+#seccion-representativa img {
+    width: 90%;
+    display: block;
+    margin: 0 auto;
+    border: 1px solid #cccccc;
+}
+
+#seccion-representativa p {
+    margin-top: 8px;
+    font-size: 13px;
+    color: #555555;
+}
+
+/* FOOTER */
+#footer {
+    border-top: 2px solid #cccccc;
+    text-align: center;
+    padding: 15px;
+    font-size: 14px;
+    font-weight: bold;
+    color: #333333;
+}
+
+/* LIMPIAR FLOATS */
+.clear {
+    clear: both;
+}
+
+/* ===========================
+   RESPONSIVE
+   =========================== */
+@media (max-width: 768px) {
+
+    #contenedor {
+        width: 100%;
+        margin: 0;
+    }
+
+    #header-logo {
+        float: none;
+        margin-bottom: 10px;
+    }
+
+    #header-nav {
+        float: none;
+    }
+
+    #header-nav a {
+        margin-left: 0;
+        margin-right: 15px;
+    }
+
+    #imagen-gerente {
+        float: none;
+        width: 100%;
+        margin-bottom: 15px;
+    }
+
+    #datos-empresa {
+        float: none;
+        width: 100%;
+        margin-left: 0;
+    }
+}
