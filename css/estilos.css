@@ -186,3 +186,22 @@ body {
         margin-left: 0;
     }
 }
+
+/* ESTILOS LOGIN - SEMANA 4 */
+#seccion-login {
+    width: 400px;
+    margin: 40px auto;
+    padding: 20px;
+    border: 1px solid #333;
+    background-color: #f4f4f4;
+    text-align: center;
+}
+
+.campo {
+    text-align: left;
+}
+
+.campo input {
+    width: 95%;
+    padding: 5px;
+}
